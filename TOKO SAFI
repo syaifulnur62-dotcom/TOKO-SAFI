@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOKO SAFI | Percetakan & Fotokopi Mojokerto</title>
+
+<meta name="description" content="TOKO SAFI melayani Print, Fotokopi, Laminating, Cetak Foto, Undangan Kenduri, Scan Dokumen dan ATK di Mojokerto.">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#0f766e,#14b8a6);
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#0f766e;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:50px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+color:#0f766e;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0f766e;
+}
+
+.about{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+line-height:1.8;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-box{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact-box h3{
+margin-bottom:15px;
+color:#0f766e;
+}
+
+.contact-box a{
+text-decoration:none;
+color:#0f766e;
+font-weight:bold;
+}
+
+footer{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+header h1{
+font-size:2rem;
+}
+
+.contact{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TOKO SAFI</h1>
+<p>Percetakan • Fotokopi • Cetak Foto • Laminating • ATK</p>
+
+<a class="btn"
+href="https://wa.me/6285608428895">
+Hubungi WhatsApp
+</a>
+</header>
+
+<section class="container">
+<h2 class="section-title">Layanan Kami</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🖨 Print Dokumen</h3>
+<p>Cetak dokumen hitam putih dan berwarna dengan hasil berkualitas.</p>
+</div>
+
+<div class="card">
+<h3>📄 Fotokopi</h3>
+<p>Melayani fotokopi cepat dan rapi untuk berbagai kebutuhan.</p>
+</div>
+
+<div class="card">
+<h3>📷 Cetak Foto</h3>
+<p>Cetak foto berbagai ukuran dengan kualitas tajam.</p>
+</div>
+
+<div class="card">
+<h3>📚 Laminating</h3>
+<p>Laminating dokumen agar lebih awet dan profesional.</p>
+</div>
+
+<div class="card">
+<h3>💌 Undangan Kenduri</h3>
+<p>Melayani cetak dan desain undangan kenduri.</p>
+</div>
+
+<div class="card">
+<h3>✍ Pengetikan</h3>
+<p>Jasa pengetikan dokumen dan pembuatan surat.</p>
+</div>
+
+<div class="card">
+<h3>📠 Scan Dokumen</h3>
+<p>Scan dokumen menjadi file PDF atau gambar.</p>
+</div>
+
+<div class="card">
+<h3>🛒 ATK</h3>
+<p>Menjual berbagai kebutuhan alat tulis kantor.</p>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Tentang TOKO SAFI</h2>
+
+<div class="about">
+<p>
+TOKO SAFI adalah usaha percetakan dan fotokopi yang berlokasi di Desa Beratwetan,
+Kecamatan Gedeg, Kabupaten Mojokerto.
+</p>
+
+<br>
+
+<p>
+Kami melayani kebutuhan masyarakat untuk Print, Fotokopi, Laminating,
+Cetak Foto, Undangan Kenduri, Scan Dokumen dan berbagai kebutuhan ATK.
+</p>
+
+<br>
+
+<p>
+Pemilik:
+<b>Muhammad Nur Syaifulloh</b>
+</p>
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Kontak Kami</h2>
+
+<div class="contact">
+
+<div class="contact-box">
+<h3>Alamat</h3>
+
+<p>
+Ds. Beratwetan RT 03 / RW 06<br>
+(Box Ijo Gampeng Kali)<br>
+Kec. Gedeg<br>
+Kab. Mojokerto
+</p>
+</div>
+
+<div class="contact-box">
+<h3>Media Sosial</h3>
+
+<p>
+WhatsApp:
+<a href="https://wa.me/6285608428895">
+0856-0842-8895
+</a>
+</p>
+
+<br>
+
+<p>
+Facebook:<br>
+M Nur Syaiful loh
+</p>
+
+<br>
+
+<p>
+Instagram:<br>
+@muhammad_nur_syaifulloh
+</p>
+
+<br>
+
+<p>
+TikTok:<br>
+M Nur Syaifulloh
+</p>
+
+<br>
+
+<p>
+YouTube:<br>
+Muhammad Nur Syaifulloh
+</p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 TOKO SAFI - Percetakan & Fotokopi Mojokerto
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/6285608428895">
+💬 Chat WhatsApp
+</a>
+
+</body>
+</html>
